@@ -1,0 +1,14 @@
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+*.log
+backend/verify-schema-detailed.js
+backend/verify-schema-final.js
+backend/simple-test.js
+backend/probe-*
+backend/test-*
+backend/check-schema.js
+backend/migrate-info.js
+backend/seed-charities.js
